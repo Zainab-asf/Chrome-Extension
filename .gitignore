@@ -1,0 +1,14 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Build artifacts
+/dist/
+/build/
+/node_modules/
